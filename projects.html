@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Aman's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">My Portfolio</div>
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="hero-left">
+                <h1>Project <span class="accent">Portfolio</span></h1>
+                <p>Selected GitHub repositories that highlight front-end work and small web tools.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="project-grid">
+                <div class="card">
+                    <div class="project-icon-wrapper icon-blue">
+                        <i data-lucide="book-open"></i>
+                    </div>
+                    <h3><a href="https://github.com/debugging03/syllabuzz" target="_blank">syllabuzz</a><span class="badge badge-blue">Local Release</span></h3>
+                    <p>An educational platform distributed within college to help classmates easily access organized syllabus notes and study resources.</p>
+                </div>
+                <div class="card">
+                    <div class="project-icon-wrapper icon-purple">
+                        <i data-lucide="book"></i>
+                    </div>
+                    <h3><a href="https://a-to-y.vercel.app/" target="_blank" rel="noopener noreferrer">A-2-Y</a><span class="badge badge-purple">Client Work</span></h3>
+                    <p>Client project: lightweight site for uploading book chapters, includes a simple admin panel.</p>
+                </div>
+                <div class="card">
+                    <div class="project-icon-wrapper icon-green">
+                        <i data-lucide="chef-hat"></i>
+                    </div>
+                    <h3><a href="https://rajmehta23.github.io/FoodieAI/" target="_blank">FoodAi</a><span class="badge badge-green">Collaboration</span></h3>
+                    <p>Collaboration project: An AI-powered application designed to analyze ingredients and recommend personalized food recipes.</p>
+                </div>
+                <div class="card">
+                    <div class="project-icon-wrapper icon-orange">
+                        <i data-lucide="lock-keyhole-open"></i>
+                    </div>
+                    <h3><a href="https://github.com/debugging03/cr-unblocker-chrome"
+                            target="_blank">cr-unblocker-chrome</a></h3>
+                    <p>Passion project: a Chrome extension to bypass blocked content and simplify local testing.</p>
+                </div>
+                <div class="card">
+                    <div class="project-icon-wrapper icon-red">
+                        <i data-lucide="map-pin"></i>
+                    </div>
+                    <h3><a href="https://github.com/debugging03/pin-explorer" target="_blank">pin-explorer</a></h3>
+                    <p>Interactive pin explorer for browsing location markers and simple map interactions.</p>
+                </div>
+                <div class="card">
+                    <div class="project-icon-wrapper icon-teal">
+                        <i data-lucide="terminal"></i>
+                    </div>
+                    <h3><a href="https://github.com/debugging03/debugging03" target="_blank">debugging03</a></h3>
+                    <p>Personal profile repo collecting front-end experiments, starter templates, and notes.</p>
+                </div>
+                <div class="card">
+                    <div class="project-icon-wrapper icon-yellow">
+                        <i data-lucide="code-2"></i>
+                    </div>
+                    <h3><a href="https://github.com/debugging03/practise-ground" target="_blank">practise-ground</a>
+                    </h3>
+                    <p>HTML/CSS practice examples and layout experiments used during learning.</p>
+                </div>
+                <div class="card">
+                    <div class="project-icon-wrapper icon-pink">
+                        <i data-lucide="folder-kanban"></i>
+                    </div>
+                    <h3><a href="https://github.com/debugging03/demo-repo" target="_blank">demo-repo</a></h3>
+                    <p>Collection of demo projects and quick code snippets.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>Projects listed from My GitHub profile github.com/debugging03.</footer>
+    <script src="script.js"></script>
+    <script type="module">
+        import { createIcons, BookOpen, Book, ChefHat, LockKeyholeOpen, MapPin, Terminal, Code2, FolderKanban } from 'https://esm.sh/lucide@0.400.0';
+
+        createIcons({
+            icons: {
+                BookOpen,
+                Book,
+                ChefHat,
+                LockKeyholeOpen,
+                MapPin,
+                Terminal,
+                Code2,
+                FolderKanban
+            }
+        });
+    </script>
+</body>
+
+</html>

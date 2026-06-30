@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills | Aman's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+</head>
+
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">My Portfolio</div>
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="hero-left">
+                <h1>Skills <span class="accent">Overview</span></h1>
+                <p>Here are my key front-end skills and their current proficiency levels.</p>
+            </div>
+        </section>
+
+        <section class="skills-container">
+            <h2 class="category-title">Core Frontend</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon html-color">
+                        <i class="devicon-html5-plain colored"></i>
+                    </div>
+                    <div class="skill-info">
+                        <h4>HTML5</h4>
+                        <p>Semantic markup, SEO, and Accessibility</p>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon css-color">
+                        <i class="devicon-css3-plain colored"></i>
+                    </div>
+                    <div class="skill-info">
+                        <h4>CSS3</h4>
+                        <p>Flexbox, Grid, Animations, Variables</p>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon js-color">
+                        <i class="devicon-javascript-plain colored"></i>
+                    </div>
+                    <div class="skill-info">
+                        <h4>ES6+ JavaScript</h4>
+                        <p>DOM Manipulation, Async/Await, Web APIs</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="category-title">UI & Responsive Layouts</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon flex-color">
+                        <i data-lucide="layout-template"></i>
+                    </div>
+                    <div class="skill-info">
+                        <h4>Flexbox</h4>
+                        <p>One-dimensional alignment & spacing</p>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon grid-color">
+                        <i data-lucide="grid-3x3"></i>
+                    </div>
+                    <div class="skill-info">
+                        <h4>CSS Grid</h4>
+                        <p>Two-dimensional layout structure</p>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon media-color">
+                        <i data-lucide="smartphone"></i>
+                    </div>
+                    <div class="skill-info">
+                        <h4>Media Queries</h4>
+                        <p>Responsive design & mobile-first layouts</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="category-title">Tools & Frameworks</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon git-color">
+                        <i class="devicon-git-plain colored"></i>
+                    </div>
+                    <div class="skill-info">
+                        <h4>Git</h4>
+                        <p>Version control and branch management</p>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon github-color">
+                        <i class="devicon-github-original"></i>
+                    </div>
+                    <div class="skill-info">
+                        <h4>GitHub</h4>
+                        <p>Remote repositories and collaborations</p>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon cmd-color">
+                        <i data-lucide="terminal"></i>
+                    </div>
+                    <div class="skill-info">
+                        <h4>Command Line</h4>
+                        <p>Basic CLI commands & shell navigation</p>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon tailwind-color">
+                        <i class="devicon-tailwindcss-plain colored"></i>
+                    </div>
+                    <div class="skill-info">
+                        <h4>Tailwind CSS</h4>
+                        <p>Utility-first styles & rapid UI building</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+    <script type="module">
+        import { createIcons, LayoutTemplate, Grid3x3, Smartphone, Terminal } from 'https://esm.sh/lucide@0.400.0';
+
+        createIcons({
+            icons: {
+                LayoutTemplate,
+                Grid3x3,
+                Smartphone,
+                Terminal
+            }
+        });
+    </script>
+</body>
+
+</html>
