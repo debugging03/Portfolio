@@ -1,0 +1,96 @@
+/* Project Section Styles */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 22px;
+}
+
+.card {
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 22px;
+}
+
+.card h3 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+}
+
+.card p {
+    color: #c0c4eb;
+    line-height: 1.7;
+    font-size: 0.97rem;
+    margin-bottom: 18px;
+}
+
+.card a {
+    display: inline-block;
+    color: #4c6dff;
+    font-weight: 600;
+}
+
+.project-icon-wrapper {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    background-color: rgba(var(--proj-color, 255, 255, 255), 0.12);
+    border: 1px solid rgba(var(--proj-color, 255, 255, 255), 0.25);
+    color: rgb(var(--proj-color, 255, 255, 255));
+}
+
+.card:hover .project-icon-wrapper {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.project-icon-wrapper i {
+    width: 22px;
+    height: 22px;
+}
+
+/* Project Badges */
+.badge {
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 3.5px 8.5px;
+    border-radius: 6px;
+    display: inline-block;
+    background-color: rgba(var(--badge-color, 255, 255, 255), 0.12);
+    border: 1px solid rgba(var(--badge-color, 255, 255, 255), 0.25);
+    color: rgb(var(--badge-color, 255, 255, 255));
+}
+
+/* Color Variables for Badges & Icons */
+.icon-blue { --proj-color: 76, 109, 255; }
+.icon-purple { --proj-color: 168, 85, 247; }
+.icon-green { --proj-color: 34, 197, 94; }
+.icon-orange { --proj-color: 249, 115, 22; }
+.icon-red { --proj-color: 239, 68, 68; }
+.icon-teal { --proj-color: 20, 184, 166; }
+.icon-yellow { --proj-color: 234, 179, 8; }
+.icon-pink { --proj-color: 236, 72, 153; }
+
+.badge-blue { --badge-color: 76, 109, 255; }
+.badge-purple { --badge-color: 168, 85, 247; }
+.badge-green { --badge-color: 34, 197, 94; }
+
+/* Responsive Project Grid */
+@media (max-width: 920px) {
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+}

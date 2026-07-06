@@ -1,0 +1,26 @@
+/* Timeline Styles for About Page */
+.timeline-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 12px;
+}
+
+.timeline-item {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+}
+
+.timeline-year {
+    min-width: 72px;
+    font-weight: 700;
+    color: #8fa1ff;
+}
+
+.timeline-content {
+    background: rgba(255, 255, 255, 0.02);
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+}

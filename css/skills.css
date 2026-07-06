@@ -1,0 +1,80 @@
+/* Skills Section Styles */
+.skills-container {
+    margin-top: 20px;
+}
+
+.category-title {
+    font-size: 1.35rem;
+    font-weight: 600;
+    margin-top: 40px;
+    margin-bottom: 18px;
+    color: #a0aec0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    padding-bottom: 8px;
+    letter-spacing: 0.03em;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.skill-card {
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.skill-card:hover {
+    background-color: rgba(255, 255, 255, 0.06);
+    border-color: rgba(255, 255, 255, 0.12);
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 10px 25px rgba(2, 3, 27, 0.8);
+}
+
+.skill-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    font-size: 26px;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+    background-color: rgba(var(--icon-color, 255, 255, 255), 0.1);
+    border: 1px solid rgba(var(--icon-color, 255, 255, 255), 0.25);
+    color: rgb(var(--icon-color, 255, 255, 255));
+}
+
+.skill-card:hover .skill-icon {
+    transform: scale(1.1) rotate(5deg);
+}
+
+.skill-icon i,
+.skill-icon svg {
+    width: 26px;
+    height: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Icon Colors and Borders using variables to reduce redundancy */
+.html-color { --icon-color: 227, 79, 38; }
+.css-color { --icon-color: 21, 114, 182; }
+.js-color { --icon-color: 247, 223, 30; }
+.flex-color { --icon-color: 20, 184, 166; }
+.grid-color { --icon-color: 6, 182, 212; }
+.media-color { --icon-color: 168, 85, 247; }
+.git-color { --icon-color: 240, 80, 50; }
+.github-color { --icon-color: 255, 255, 255; }
+.cmd-color { --icon-color: 74, 222, 128; }
+.tailwind-color { --icon-color: 56, 189, 248; }
